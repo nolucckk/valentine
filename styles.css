@@ -1,0 +1,99 @@
+/* Import an elegant cursive font */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    /* Cuter Background: Soft radial gradient */
+    background: radial-gradient(circle, #fff0f3 0%, #f9e3e3 100%);
+    font-family: 'Dancing Script', 'Brush Script MT', cursive;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Optional: Add a subtle animated shimmer to the background */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(45deg, rgba(255,255,255,0) 45%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0) 55%);
+    background-size: 200% 200%;
+    animation: shimmer 5s infinite;
+    z-index: 0;
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% -200%; }
+    100% { background-position: 200% 200%; }
+}
+
+.container {
+    text-align: center;
+    z-index: 10;
+}
+
+h1 {
+    font-size: 3.5em;
+    color: #d32f2f;
+    /* Text glow for extra cuteness */
+    text-shadow: 2px 2px 4px rgba(211, 47, 47, 0.2);
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.yes-button {
+    font-size: 1.5em;
+    padding: 12px 24px;
+    margin-right: 10px;
+    background-color: #ff4d6d; /* Changed to a cute pink-red */
+    color: white;
+    border: none;
+    border-radius: 50px; /* Rounded pill shape is cuter */
+    cursor: pointer;
+    font-family: inherit;
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.3);
+    transition: transform 0.2s;
+}
+
+.no-button {
+    font-size: 1.5em;
+    padding: 12px 24px;
+    background-color: #a4a4a4; /* Neutral grey for contrast */
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform 0.2s;
+}
+
+.gif_container img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Floating Hearts */
+.heart {
+    position: fixed;
+    top: -10vh;
+    color: #ff85a1;
+    font-size: 1.5rem;
+    z-index: 1;
+    user-select: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
